@@ -34,8 +34,6 @@
 
 查看 AI 回答中的品牌提及与来源，审计官网，跟进内容整改。
 
-[体验交互演示 →](https://www.honesttai.com/interactive/preview.html)
-
 </td>
 </tr>
 <tr>

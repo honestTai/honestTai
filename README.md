@@ -34,8 +34,6 @@ A local-first desktop workbench for AI coding agents, providers, keys, and model
 
 See brand visibility in AI answers, inspect sources, audit websites, and track improvements.
 
-[Try the interactive demo →](https://www.honesttai.com/interactive/preview.html)
-
 </td>
 </tr>
 <tr>
