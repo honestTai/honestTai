@@ -2,7 +2,7 @@
 
 [Portfolio](../README.md) · [中文说明](METHODOLOGY.zh-CN.md) · [Methodology](METHODOLOGY.md)
 
-Observed at **2026-11-29T01:25:27Z**. All 43 public repositories, including forks.
+Observed at **2026-11-30T01:27:10Z**. All 42 public repositories, including forks.
 
 ## auto-video-workflow
 
@@ -107,14 +107,6 @@ Observed at **2026-11-29T01:25:27Z**. All 43 public repositories, including fork
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/honestTai.svg"><img src="../assets/metrics/honestTai-light.svg" alt="Retained-event history"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/honestTai-daily.svg"><img src="../assets/metrics/honestTai-daily-light.svg" alt="Observed daily totals"></picture>
-
-## honestTai-Tool-Xianyu
-
-[Repository](https://github.com/honestTai/honestTai-Tool-Xianyu)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/honestTai-Tool-Xianyu.svg"><img src="../assets/metrics/honestTai-Tool-Xianyu-light.svg" alt="Retained-event history"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/honestTai-Tool-Xianyu-daily.svg"><img src="../assets/metrics/honestTai-Tool-Xianyu-daily-light.svg" alt="Observed daily totals"></picture>
 
 ## house-price-bigdata-analysis
 
