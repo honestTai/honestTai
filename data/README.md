@@ -2,15 +2,7 @@
 
 [Portfolio](../README.md) · [中文说明](METHODOLOGY.zh-CN.md) · [Methodology](METHODOLOGY.md)
 
-Observed at **2026-12-12T15:40:18Z**. All 42 public repositories, including forks.
-
-## auto-video-workflow
-
-[Repository](https://github.com/honestTai/auto-video-workflow)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/auto-video-workflow.svg"><img src="../assets/metrics/auto-video-workflow-light.svg" alt="Retained-event history"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/auto-video-workflow-daily.svg"><img src="../assets/metrics/auto-video-workflow-daily-light.svg" alt="Observed daily totals"></picture>
+Observed at **2026-12-12T15:40:18Z**. All 40 public repositories, including forks.
 
 ## awesome-lint
 
@@ -59,14 +51,6 @@ Observed at **2026-12-12T15:40:18Z**. All 42 public repositories, including fork
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/cosmetics-ingredients-miniprogram.svg"><img src="../assets/metrics/cosmetics-ingredients-miniprogram-light.svg" alt="Retained-event history"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/cosmetics-ingredients-miniprogram-daily.svg"><img src="../assets/metrics/cosmetics-ingredients-miniprogram-daily-light.svg" alt="Observed daily totals"></picture>
-
-## DouYin_Spider
-
-[Repository](https://github.com/honestTai/DouYin_Spider)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/DouYin_Spider.svg"><img src="../assets/metrics/DouYin_Spider-light.svg" alt="Retained-event history"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/DouYin_Spider-daily.svg"><img src="../assets/metrics/DouYin_Spider-daily-light.svg" alt="Observed daily totals"></picture>
 
 ## faliang-codex-ex
 
