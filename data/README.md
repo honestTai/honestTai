@@ -2,7 +2,15 @@
 
 [Portfolio](../README.md) · [中文说明](METHODOLOGY.zh-CN.md) · [Methodology](METHODOLOGY.md)
 
-Observed at **2026-12-13T14:32:07Z**. All 40 public repositories, including forks.
+Observed at **2026-12-14T15:50:16Z**. All 41 public repositories, including forks.
+
+## auto-video-workflow
+
+[Repository](https://github.com/honestTai/auto-video-workflow)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/auto-video-workflow.svg"><img src="../assets/metrics/auto-video-workflow-light.svg" alt="Retained-event history"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/auto-video-workflow-daily.svg"><img src="../assets/metrics/auto-video-workflow-daily-light.svg" alt="Observed daily totals"></picture>
 
 ## awesome-lint
 
