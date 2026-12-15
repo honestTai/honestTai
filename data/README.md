@@ -2,7 +2,7 @@
 
 [Portfolio](../README.md) · [中文说明](METHODOLOGY.zh-CN.md) · [Methodology](METHODOLOGY.md)
 
-Observed at **2026-12-14T15:50:16Z**. All 41 public repositories, including forks.
+Observed at **2026-12-15T20:25:58Z**. All 42 public repositories, including forks.
 
 ## auto-video-workflow
 
@@ -139,6 +139,14 @@ Observed at **2026-12-14T15:50:16Z**. All 41 public repositories, including fork
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/hrouter-market-pulse.svg"><img src="../assets/metrics/hrouter-market-pulse-light.svg" alt="Retained-event history"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/hrouter-market-pulse-daily.svg"><img src="../assets/metrics/hrouter-market-pulse-daily-light.svg" alt="Observed daily totals"></picture>
+
+## Kettu
+
+[Repository](https://github.com/honestTai/Kettu)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/Kettu.svg"><img src="../assets/metrics/Kettu-light.svg" alt="Retained-event history"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/Kettu-daily.svg"><img src="../assets/metrics/Kettu-daily-light.svg" alt="Observed daily totals"></picture>
 
 ## magpie
 

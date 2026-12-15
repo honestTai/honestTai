@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-14T15:50:16Z",
+  "observed_at": "2026-12-15T20:25:58Z",
   "source": "https://api.github.com",
   "repos": [
     {
@@ -16,7 +16,7 @@
       "star_dates": [],
       "fork_dates": [],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "awesome-lint",
@@ -37,7 +37,7 @@
         "2026-10-17T08:59:06Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "campus-mutual-aid-cs",
@@ -55,7 +55,7 @@
         "2026-10-15T08:01:12Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "campus-mutual-aid-im",
@@ -73,7 +73,7 @@
         "2026-10-15T08:01:18Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "cc-switch",
@@ -94,7 +94,7 @@
         "2026-10-17T08:59:10Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "collaborative-filtering-food-recommendation",
@@ -112,7 +112,7 @@
         "2026-10-15T08:01:43Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "cosmetics-ingredients-miniprogram",
@@ -130,7 +130,7 @@
         "2026-10-15T08:01:52Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "faliang-codex-ex",
@@ -151,7 +151,7 @@
         "2026-10-14T15:48:12Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "flask-recruitment-visualization",
@@ -169,7 +169,7 @@
         "2026-10-15T08:02:00Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "geo-console",
@@ -211,7 +211,7 @@
         "2026-12-08T03:32:43Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "grad-project-studio",
@@ -229,7 +229,7 @@
         "2026-10-15T08:02:07Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "honestTai",
@@ -241,7 +241,7 @@
       "forks": 2,
       "open_issues_and_prs": 0,
       "language": "Python",
-      "pushed_at": "2026-12-13T14:32:28Z",
+      "pushed_at": "2026-12-14T15:50:56Z",
       "star_dates": [
         "2026-09-15T13:08:41Z",
         "2026-09-16T03:31:58Z"
@@ -250,8 +250,8 @@
         "2026-10-14T15:48:16Z",
         "2026-10-23T07:52:47Z"
       ],
-      "star_history_observed_at": "2026-12-14T15:50:16Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "star_history_observed_at": "2026-12-15T20:25:58Z",
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "house-price-bigdata-analysis",
@@ -269,7 +269,7 @@
         "2026-10-15T08:02:16Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "house-price-ml-visualization",
@@ -287,7 +287,7 @@
         "2026-10-15T08:02:31Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "hrouter-canvas",
@@ -305,7 +305,7 @@
         "2026-10-15T23:53:38Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "HRouter-Desktop",
@@ -330,7 +330,7 @@
         "2026-10-14T15:46:20Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "hrouter-market-pulse",
@@ -353,7 +353,23 @@
         "2026-11-19T02:44:20Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
+    },
+    {
+      "name": "Kettu",
+      "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "is_fork": true,
+      "archived": false,
+      "created_at": "2026-12-15T03:58:52Z",
+      "stars": 0,
+      "forks": 0,
+      "open_issues_and_prs": 0,
+      "language": null,
+      "pushed_at": "2026-12-15T03:28:48Z",
+      "star_dates": [],
+      "fork_dates": [],
+      "star_history_observed_at": null,
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "magpie",
@@ -369,7 +385,7 @@
       "star_dates": [],
       "fork_dates": [],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "microservices-community-errand",
@@ -387,7 +403,7 @@
         "2026-10-15T23:54:03Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "motion-lib",
@@ -406,7 +422,7 @@
         "2026-11-29T00:27:46Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "php-property-management",
@@ -424,7 +440,7 @@
         "2026-10-15T23:54:07Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "python-novel-data-analysis",
@@ -442,7 +458,7 @@
         "2026-10-15T23:54:11Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "python-web-security-scanner",
@@ -461,7 +477,7 @@
         "2026-11-29T10:55:13Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "recruitment-data-visualization",
@@ -479,7 +495,7 @@
         "2026-10-15T23:54:32Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "rent-project",
@@ -505,7 +521,7 @@
         "2026-11-17T18:49:56Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "seedance-movie-mcp",
@@ -527,7 +543,7 @@
         "2026-10-14T15:47:50Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "seehtml-ai",
@@ -552,7 +568,7 @@
         "2026-10-14T15:47:00Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "spark-takeaway-data-analysis",
@@ -570,7 +586,7 @@
         "2026-10-15T23:54:49Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "Spider_XHS",
@@ -586,7 +602,7 @@
       "star_dates": [],
       "fork_dates": [],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "springboot-building-materials",
@@ -604,7 +620,7 @@
         "2026-10-15T23:59:19Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "springboot-pet-adoption",
@@ -622,7 +638,7 @@
         "2026-10-15T08:00:51Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "sub2api-1",
@@ -640,7 +656,7 @@
         "2026-10-17T08:59:32Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "tauri-markdown-reader",
@@ -664,7 +680,7 @@
         "2026-10-14T15:47:16Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "tourism-perception-bigdata",
@@ -683,7 +699,7 @@
         "2026-10-23T07:52:02Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "vue-community-food-ordering",
@@ -701,7 +717,7 @@
         "2026-10-15T23:59:45Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "vue-game-company-website",
@@ -719,7 +735,7 @@
         "2026-10-17T08:58:26Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "vue-library-management",
@@ -737,7 +753,7 @@
         "2026-10-17T08:58:40Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "vue-springboot-gym-management",
@@ -755,7 +771,7 @@
         "2026-10-17T08:58:44Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "vue-springboot-photo-sharing",
@@ -773,7 +789,7 @@
         "2026-10-17T08:58:51Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "wechat-shop-netCore",
@@ -796,7 +812,7 @@
         "2026-10-14T15:47:36Z"
       ],
       "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     },
     {
       "name": "zongheng-novel-bigdata-analysis",
@@ -814,7 +830,7 @@
         "2026-10-17T08:58:58Z"
       ],
       "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-14T15:50:16Z"
+      "fork_history_observed_at": "2026-12-15T20:25:58Z"
     }
   ]
 }
