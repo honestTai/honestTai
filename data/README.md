@@ -2,7 +2,7 @@
 
 [Portfolio](../README.md) · [中文说明](METHODOLOGY.zh-CN.md) · [Methodology](METHODOLOGY.md)
 
-Observed at **2026-12-23T07:23:05Z**. All 42 public repositories, including forks.
+Observed at **2026-12-24T07:30:33Z**. All 42 public repositories, including forks.
 
 ## auto-video-workflow
 
@@ -140,13 +140,13 @@ Observed at **2026-12-23T07:23:05Z**. All 42 public repositories, including fork
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/hrouter-market-pulse-daily.svg"><img src="../assets/metrics/hrouter-market-pulse-daily-light.svg" alt="Observed daily totals"></picture>
 
-## Kettu
+## hsocial
 
-[Repository](https://github.com/honestTai/Kettu)
+[Repository](https://github.com/honestTai/hsocial)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/Kettu.svg"><img src="../assets/metrics/Kettu-light.svg" alt="Retained-event history"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/hsocial.svg"><img src="../assets/metrics/hsocial-light.svg" alt="Retained-event history"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/Kettu-daily.svg"><img src="../assets/metrics/Kettu-daily-light.svg" alt="Observed daily totals"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/metrics/hsocial-daily.svg"><img src="../assets/metrics/hsocial-daily-light.svg" alt="Observed daily totals"></picture>
 
 ## magpie
 
