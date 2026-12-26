@@ -221,6 +221,15 @@ def event_history(fetch, cached, observed_at, now):
         return cached, observed_at
 
 
+def prune_stale_svgs(directory, expected_filenames):
+    folder = ROOT / directory
+    if not folder.exists():
+        return
+    for item in folder.glob('*.svg'):
+        if item.name not in expected_filenames:
+            item.unlink()
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
     config = json.loads((ROOT / 'data/projects.json').read_text())
@@ -247,15 +256,26 @@ def main():
     history_path = ROOT / 'data/daily.json'
     history = json.loads(history_path.read_text()) if history_path.exists() else []
     history = upsert_daily(history, repos, now)
+    expected_metrics = set()
+    expected_badges = set()
     for r in repos:
         write_themed(f'assets/metrics/{r["name"]}.svg', chart(r, history, now))
         write_themed(f'assets/metrics/{r["name"]}-daily.svg', chart(r, history, now, False))
+        expected_metrics.update({
+            f'{r["name"]}.svg',
+            f'{r["name"]}-light.svg',
+            f'{r["name"]}-daily.svg',
+            f'{r["name"]}-daily-light.svg',
+        })
         badge = text(28, 37, 'PUBLIC FORK' if r['is_fork'] else 'PUBLIC PROJECT', 12, '#45DCC3', 600)
         badge += text(215, 37, f"★ {r['stars']} stars", 15, '#A8FF57', 600)
         badge += text(370, 37, f"⑂ {r['forks']} forks", 15, '#9BE8D6', 600)
         badge += text(530, 37, r['language'] or 'Documentation', 13, '#dce6f5')
         badge += text(740, 37, 'Pushed ' + r['pushed_at'][:10], 12)
         write_themed(f'assets/badges/{r["name"]}.svg', svg(badge, f'{r["name"]} public repository summary', 64))
+        expected_badges.update({f'{r["name"]}.svg', f'{r["name"]}-light.svg'})
+    prune_stale_svgs('assets/metrics', expected_metrics)
+    prune_stale_svgs('assets/badges', expected_badges)
     body = text(32, 34, 'THE PUBLIC WORKBENCH', 12, '#A8FF57', 600)
     values = [(len(repos), 'PUBLIC REPOSITORIES'), (sum(r['stars'] for r in repos), 'STARS ACROSS REPOS'), (sum(r['forks'] for r in repos), 'FORKS ACROSS REPOS')]
     for i, (number, label) in enumerate(values):

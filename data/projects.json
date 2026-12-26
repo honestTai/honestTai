@@ -1,8 +1,8 @@
 {
-  "HRouter-Desktop": {
-    "title": "HRouter Desktop",
-    "en": "A local-first workbench for AI coding agents, providers, and model routes.",
-    "zh": "AI 编程工具、供应商配置与模型路由的本地优先工作台。",
+  "hsocial": {
+    "title": "hsocial",
+    "en": "Open-source local-first AI Agent workbench for macOS, Windows, Linux & iPhone with Noise E2EE and 4K/60fps remote desktop.",
+    "zh": "开源本地优先个人 Agent 工作台，覆盖 macOS、Windows、Linux 与 iPhone，支持端到端加密与 4K/60fps 远程桌面。",
     "category": "AI infrastructure"
   },
   "geo-console": {
@@ -11,11 +11,11 @@
     "zh": "基于证据的 AI 可见性监测、品牌提及与内容整改。",
     "category": "Business systems"
   },
-  "rent-project": {
-    "title": "Rent Project",
-    "en": "Rental operations, electronic contracts, installment bills, and fulfillment.",
-    "zh": "租赁运营、电子合同、分期账单与履约管理。",
-    "category": "Business systems"
+  "motion-lib": {
+    "title": "motion-lib",
+    "en": "Declarative motion library for HTML-to-video (HyperFrames + GSAP).",
+    "zh": "基于 HyperFrames 与 GSAP 的声明式 HTML 转视频动效库。",
+    "category": "Creative tools"
   },
   "seehtml-ai": {
     "title": "SeeHTML AI",
@@ -47,34 +47,10 @@
     "zh": "写稿、事实核验、WeMD 审稿与微信公众号草稿工作流。",
     "category": "Skills & plugins"
   },
-  "grad-project-studio": {
-    "title": "Grad Project Studio",
-    "en": "Evidence-linked system design, code, PlantUML, reports, and presentation workflows.",
-    "zh": "串联真实证据的系统设计、代码、PlantUML、报告与答辩工作流。",
-    "category": "Skills & plugins"
-  },
-  "honestTai-Tool-Xianyu": {
-    "title": "Xianyu Toolkit",
-    "en": "Listing monitoring, AI-assisted filtering, and configurable notifications.",
-    "zh": "商品监测、AI 辅助筛选与多渠道通知。",
-    "category": "Automation"
-  },
-  "wechat-shop-netCore": {
-    "title": "WeChat Shop",
-    "en": "A historical ASP.NET Core shop backend for source exploration.",
-    "zh": "用于源码阅读的历史 ASP.NET Core 商城后端。",
-    "category": "Source archive"
-  },
-  "cc-switch": {
-    "title": "CC Switch",
-    "en": "Fork of the cross-platform configuration assistant for AI coding tools.",
-    "zh": "跨平台 AI 编程工具配置助手的 Fork。",
-    "category": "Upstream fork"
-  },
-  "awesome-lint": {
-    "title": "Awesome Lint",
-    "en": "Fork of the linter for Awesome lists.",
-    "zh": "Awesome 清单规范检查工具的 Fork。",
+  "sub2api-1": {
+    "title": "sub2api-1",
+    "en": "Security research fork of Wei-Shaw/sub2api for the merged EasyPay callback forgery fix (PR #7888).",
+    "zh": "Wei-Shaw/sub2api 安全研究 Fork，对应已合并的 EasyPay 回调伪造修复（PR #7888）。",
     "category": "Upstream fork"
   },
   "honestTai": {

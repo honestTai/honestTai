@@ -1,88 +1,49 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-09-13",
+  "updated_at": "2026-12-26",
   "owner": "honestTai",
   "brand": "HRouter",
-  "service_url": "https://hrouter.net/home",
+  "service_url": "https://hrouter.net/",
   "projects": [
     {
-      "slug": "HRouter-Desktop",
-      "name": "HRouter Desktop",
+      "slug": "hsocial",
+      "name": "hsocial",
       "category": "ai-apps",
-      "repository": "https://github.com/honestTai/HRouter-Desktop",
+      "repository": "https://github.com/honestTai/hsocial",
       "tagline": {
-        "zh": "一个 Key，配置你的 AI 编程工具。",
-        "en": "One key. Your AI coding tools, configured."
+        "zh": "把你的所有电脑，连成一支个人 AI 团队。",
+        "en": "Turn all your computers into one AI team."
       },
       "description": {
-        "zh": "把模型识别、路由配置和用量查询放进一个桌面客户端，减少在不同工具的配置文件之间来回切换。",
-        "en": "Discover models, configure routing, and track usage in one desktop app instead of juggling configuration files."
+        "zh": "开源本地优先个人 Agent 工作台，支持 7+ 编程代理、多设备协同、Noise 端到端加密、4K/60fps 硬件远程桌面与内置 HRouter 预设。",
+        "en": "Open-source local-first AI Agent workbench for macOS, Windows, Linux & iPhone with 7+ coding agents, Noise E2EE, 4K/60fps remote desktop, and built-in HRouter preset."
       },
       "audience": {
-        "zh": "同时使用多个 AI 编程工具，希望集中配置模型与查看用量的开发者。",
-        "en": "Developers who use multiple AI coding tools and want a central place for model configuration and usage."
+        "zh": "在多台电脑与手机上协同驱动多个 AI 编程代理与本地工具链的开发者与个人团队。",
+        "en": "Developers and solo builders orchestrating multiple local AI coding agents across desktop and mobile devices."
       },
       "primary_cta": {
-        "label": "下载客户端 / Downloads",
-        "url": "https://github.com/honestTai/HRouter-Desktop/releases"
+        "label": "访问官网 / Website",
+        "url": "https://hsocial.app/"
       },
-      "model_dependency": "hrouter-required",
-      "service_url": "https://hrouter.net/home",
-      "readme_url": "https://github.com/honestTai/HRouter-Desktop/blob/main/README.md",
+      "model_dependency": "provider-configured",
+      "service_url": "https://hrouter.net/",
+      "readme_url": "https://github.com/honestTai/hsocial/blob/master/README.md",
       "display": true,
       "display_order": 1,
       "featured": true,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
-      "license": "MIT",
-      "documentation_url": "https://github.com/honestTai/HRouter-Desktop/blob/main/README.md",
-      "download_url": "https://github.com/honestTai/HRouter-Desktop/releases/latest",
-      "demo_url": null,
-      "supported_platforms": [
-        "Windows x64",
-        "macOS Universal"
-      ],
-      "verified_release": "v0.2.15",
-      "installer_urls": {
-        "HRouter_0.2.15_universal.dmg": "https://github.com/honestTai/HRouter-Desktop/releases/download/v0.2.15/HRouter_0.2.15_universal.dmg",
-        "HRouter_0.2.15_x64-setup.exe": "https://github.com/honestTai/HRouter-Desktop/releases/download/v0.2.15/HRouter_0.2.15_x64-setup.exe"
-      }
-    },
-    {
-      "slug": "rent-project",
-      "name": "Rent Project · 支付宝租赁系统",
-      "category": "business",
-      "repository": "https://github.com/honestTai/rent-project",
-      "tagline": {
-        "zh": "让商品、租赁订单、合同与履约，在一套系统里协同。",
-        "en": "Bring rental products, orders, contracts, and fulfillment together."
-      },
-      "description": {
-        "zh": "围绕租赁业务组织商品、订单、分期账单、电子合同与经营分析，用统一中台管理权限和配置。",
-        "en": "Organize products, orders, installment bills, electronic contracts, and business analytics with shared access and configuration management."
-      },
-      "audience": {
-        "zh": "需要租赁运营后台、支付宝租赁接入和电子签约工作流的团队与开发者。",
-        "en": "Teams and developers building rental operations with Alipay workflows and electronic contracts."
-      },
-      "primary_cta": {
-        "label": "图文导览 / Visual tour",
-        "url": "https://github.com/honestTai/rent-project/blob/main/docs/SHOWCASE.md"
-      },
-      "model_dependency": "optional-ai",
-      "service_url": "https://hrouter.net/home",
-      "readme_url": "https://github.com/honestTai/rent-project/blob/main/README.md",
-      "display": true,
-      "display_order": 2,
-      "featured": true,
-      "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "AGPL-3.0",
-      "documentation_url": "https://honesttai.github.io/rent-project/",
-      "download_url": "https://github.com/honestTai/rent-project/releases/latest",
-      "demo_url": "https://github.com/honestTai/rent-project/blob/main/docs/SHOWCASE.md",
-      "supported_platforms": [],
-      "demo_type": "static-visual-tour"
+      "documentation_url": "https://hsocial.app/",
+      "download_url": "https://hsocial.app/download",
+      "demo_url": "https://hsocial.app/",
+      "supported_platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iPhone"
+      ]
     },
     {
       "slug": "geo-console",
@@ -106,19 +67,54 @@
         "url": "https://www.honesttai.com/interactive/preview.html"
       },
       "model_dependency": "provider-configured",
-      "service_url": "https://hrouter.net/home",
+      "service_url": "https://hrouter.net/",
       "readme_url": "https://github.com/honestTai/geo-console/blob/main/README.md",
       "display": true,
-      "display_order": 3,
+      "display_order": 2,
       "featured": true,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "AGPL-3.0",
       "documentation_url": "https://www.honesttai.com/help/",
       "download_url": null,
       "demo_url": "https://www.honesttai.com/interactive/preview.html",
       "supported_platforms": [],
       "demo_type": "interactive-preview"
+    },
+    {
+      "slug": "motion-lib",
+      "name": "motion-lib",
+      "category": "creative-tools",
+      "repository": "https://github.com/honestTai/motion-lib",
+      "tagline": {
+        "zh": "声明式 HTML 转视频动效库。",
+        "en": "Declarative motion library for HTML-to-video."
+      },
+      "description": {
+        "zh": "基于 HyperFrames 与 GSAP 的声明式 HTML 转视频动效库，包含 136 种动效、14 种转场、5 套主题、Canvas 粒子与 Three.js 3D 场景。",
+        "en": "Declarative motion library for HTML-to-video (HyperFrames + GSAP) with 136 effects, 14 transitions, 5 themes, canvas particles, and Three.js 3D scenes."
+      },
+      "audience": {
+        "zh": "制作程序化视频、演示动效与 HTML 转视频工作流的创作者和开发者。",
+        "en": "Creators and video developers building programmatic HTML-to-video animations."
+      },
+      "primary_cta": {
+        "label": "浏览仓库 / Repository",
+        "url": "https://github.com/honestTai/motion-lib"
+      },
+      "model_dependency": "not-required",
+      "service_url": "https://hrouter.net/",
+      "readme_url": "https://github.com/honestTai/motion-lib/blob/main/README.md",
+      "display": false,
+      "display_order": 3,
+      "featured": false,
+      "repository_status": "public",
+      "last_content_reviewed_at": "2026-12-26",
+      "license": "MIT",
+      "documentation_url": "https://github.com/honestTai/motion-lib/blob/main/README.md",
+      "download_url": null,
+      "demo_url": null,
+      "supported_platforms": []
     },
     {
       "slug": "seehtml-ai",
@@ -142,13 +138,13 @@
         "url": "https://github.com/honestTai/seehtml-ai/releases"
       },
       "model_dependency": "provider-configured",
-      "service_url": "https://hrouter.net/home",
+      "service_url": "https://hrouter.net/",
       "readme_url": "https://github.com/honestTai/seehtml-ai/blob/open-source/README.md",
-      "display": true,
+      "display": false,
       "display_order": 4,
       "featured": false,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "MIT",
       "documentation_url": "https://github.com/honestTai/seehtml-ai/blob/open-source/README.md",
       "download_url": "https://github.com/honestTai/seehtml-ai/releases/latest",
@@ -179,13 +175,13 @@
         "url": "https://github.com/honestTai/hrouter-market-pulse/releases"
       },
       "model_dependency": "host-model",
-      "service_url": "https://hrouter.net/home",
+      "service_url": "https://hrouter.net/",
       "readme_url": "https://github.com/honestTai/hrouter-market-pulse/blob/main/README.md",
-      "display": true,
+      "display": false,
       "display_order": 5,
       "featured": false,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "MIT",
       "documentation_url": "https://github.com/honestTai/hrouter-market-pulse/blob/main/README.md",
       "download_url": "https://github.com/honestTai/hrouter-market-pulse/releases/latest",
@@ -214,13 +210,13 @@
         "url": "https://github.com/honestTai/seedance-movie-mcp#quick-start--快速开始"
       },
       "model_dependency": "ark-required",
-      "service_url": "https://hrouter.net/home",
+      "service_url": "https://hrouter.net/",
       "readme_url": "https://github.com/honestTai/seedance-movie-mcp/blob/main/README.md",
-      "display": true,
+      "display": false,
       "display_order": 6,
       "featured": false,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "MIT",
       "documentation_url": "https://github.com/honestTai/seedance-movie-mcp/blob/main/README.md",
       "download_url": null,
@@ -249,13 +245,13 @@
         "url": "https://github.com/honestTai/tauri-markdown-reader/releases"
       },
       "model_dependency": "not-required",
-      "service_url": "https://hrouter.net/home",
+      "service_url": "https://hrouter.net/",
       "readme_url": "https://github.com/honestTai/tauri-markdown-reader/blob/main/README.md",
-      "display": true,
+      "display": false,
       "display_order": 7,
       "featured": false,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "MIT",
       "documentation_url": "https://github.com/honestTai/tauri-markdown-reader/blob/main/README.md",
       "download_url": "https://github.com/honestTai/tauri-markdown-reader/releases/latest",
@@ -284,13 +280,13 @@
         "url": "https://github.com/honestTai/faliang-codex-ex#环境准备"
       },
       "model_dependency": "host-model",
-      "service_url": "https://hrouter.net/home",
+      "service_url": "https://hrouter.net/",
       "readme_url": "https://github.com/honestTai/faliang-codex-ex/blob/main/README.md",
-      "display": true,
+      "display": false,
       "display_order": 8,
       "featured": false,
       "repository_status": "public",
-      "last_content_reviewed_at": "2026-09-13",
+      "last_content_reviewed_at": "2026-12-26",
       "license": "MIT",
       "documentation_url": "https://github.com/honestTai/faliang-codex-ex/blob/main/README.md",
       "download_url": null,

@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md README.zh-CN.md assets/overview.svg assets/metrics assets/badges data/latest.json data/daily.json data/README.md
+          git add README.md README.zh-CN.md assets/overview.svg assets/overview-light.svg assets/metrics assets/badges data/latest.json data/daily.json data/README.md
           if ! git diff --cached --quiet; then
             git commit -m 'chore(metrics): refresh public repository snapshots'
             git push

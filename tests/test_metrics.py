@@ -121,6 +121,18 @@ class MetricsTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 m.update_directory('README.md', [], {})
 
+    def test_prune_stale_svgs_removes_unlisted_only(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(m, 'ROOT', Path(folder)):
+            badges = Path(folder) / 'assets/badges'
+            badges.mkdir(parents=True)
+            (badges / 'keep.svg').write_text('<svg/>')
+            (badges / 'stale.svg').write_text('<svg/>')
+            (badges / 'note.txt').write_text('untouched')
+            m.prune_stale_svgs('assets/badges', {'keep.svg'})
+            self.assertTrue((badges / 'keep.svg').exists())
+            self.assertFalse((badges / 'stale.svg').exists())
+            self.assertTrue((badges / 'note.txt').exists())
+
 
 if __name__ == '__main__':
     unittest.main()

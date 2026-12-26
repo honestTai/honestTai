@@ -5,9 +5,9 @@
   <img src="assets/hero.zh-CN-light.svg" alt="honestTai">
 </picture>
 
-**你好，我是 honestTai，HRouter 的开发者与运营者。** 把日常需求做成能直接运行的工具。
+**你好，我是 honestTai，[HRouter](https://hrouter.net/) 与 [hsocial](https://hsocial.app/) 的独立开发者与运营者。** 把日常需求做成能直接运行的工具。
 
-[HRouter 官网](https://hrouter.net/) · [模型价格与状态](https://hrouter.net/models/) · [Claude Code](https://hrouter.net/docs/claude-code/) · [Codex CLI](https://hrouter.net/docs/codex/) · [Gemini CLI](https://hrouter.net/docs/gemini-cli/) · [DeepSeek](https://hrouter.net/docs/deepseek/) · [下载桌面客户端](https://github.com/honestTai/HRouter-Desktop/releases/latest) · [全部仓库](https://github.com/honestTai?tab=repositories) · [联系我](mailto:honesttibo@mail.grokbot.com)
+[HRouter 官网](https://hrouter.net/) · [hsocial 工作台](https://hsocial.app/) · [模型价格与状态](https://hrouter.net/models/) · [Claude Code](https://hrouter.net/docs/claude-code/) · [Codex CLI](https://hrouter.net/docs/codex/) · [Gemini CLI](https://hrouter.net/docs/gemini-cli/) · [DeepSeek](https://hrouter.net/docs/deepseek/) · [全部仓库](https://github.com/honestTai?tab=repositories) · [联系我](mailto:honesttibo@mail.grokbot.com)
 
 [English](README.md) · **简体中文**
 
@@ -19,12 +19,12 @@
 <tr>
 <td width="50%" valign="top">
 
-### [HRouter Desktop](https://github.com/honestTai/HRouter-Desktop)
-**少配置，多写代码。**
+### [hsocial](https://github.com/honestTai/hsocial)
+**把你的所有电脑，连成一支个人 AI 团队。**
 
-本地优先的桌面工作台，管理 AI 编程工具、供应商、密钥与模型路由。
+开源本地优先个人 Agent 工作台，覆盖 macOS、Windows、Linux 与 iPhone——支持 7+ 编程代理、Noise 端到端加密、4K/60fps 远程桌面，并内置 [HRouter](https://hrouter.net/) 一键接入预设。
 
-[下载 macOS / Windows →](https://github.com/honestTai/HRouter-Desktop/releases/latest)
+[访问官网 →](https://hsocial.app/) · [下载客户端 →](https://hsocial.app/download)
 
 </td>
 <td width="50%" valign="top">
@@ -32,29 +32,9 @@
 ### [ZZ Geo](https://github.com/honestTai/geo-console)
 **先看证据，再动手优化。**
 
-查看 AI 回答中的品牌提及与来源，审计官网，跟进内容整改。
+查看 AI 回答中的品牌提及与来源，审计官网，在统一工作台里跟进内容整改与复测。
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [SeeHTML AI](https://github.com/honestTai/seehtml-ai)
-**一个想法 → HTML → 演示文稿或视频。**
-
-在本地用 AI 创作并预览 HTML，导出 PPTX、图片或 MP4。
-
-[了解创作流程 →](https://github.com/honestTai/seehtml-ai)
-
-</td>
-<td width="50%" valign="top">
-
-### [motion-library](https://github.com/honestTai/motion-library)
-**给视频开发用的动效库。**
-
-152 张配方卡、209 条样片、Remotion 源码和 agent skill。
-
-[浏览动效库 →](https://github.com/honestTai/motion-library)
+[查看项目仓库 →](https://github.com/honestTai/geo-console)
 
 </td>
 </tr>
@@ -66,10 +46,10 @@
 
 ## 📈 Star 历史
 
-<a href="https://www.star-history.com/#honestTai/geo-console&honestTai/hrouter-market-pulse&honestTai/HRouter-Desktop&Date">
+<a href="https://www.star-history.com/#honestTai/geo-console&honestTai/hsocial&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=honestTai/geo-console%2ChonestTai/hrouter-market-pulse%2ChonestTai/HRouter-Desktop&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=honestTai/geo-console%2ChonestTai/hrouter-market-pulse%2ChonestTai/HRouter-Desktop&type=Date" alt="Star history">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=honestTai/geo-console%2ChonestTai/hsocial&type=Date&theme=dark">
+    <img src="https://api.star-history.com/svg?repos=honestTai/geo-console%2ChonestTai/hsocial&type=Date" alt="Star history">
   </picture>
 </a>
 
@@ -79,7 +59,7 @@
 
 <div align="center">
 
-Made by **honestTai** · [HRouter](https://hrouter.net/) · [Email](mailto:honesttibo@mail.grokbot.com)
+Made by **honestTai** · [HRouter](https://hrouter.net/) · [hsocial](https://hsocial.app/) · [Email](mailto:honesttibo@mail.grokbot.com)
 
 **找到喜欢的项目，试一试；遇到问题，欢迎提 Issue。**
 

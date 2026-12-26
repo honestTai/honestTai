@@ -1,137 +1,7 @@
 {
-  "observed_at": "2026-12-25T07:44:59Z",
+  "observed_at": "2026-12-26T07:18:18Z",
   "source": "https://api.github.com",
   "repos": [
-    {
-      "name": "auto-video-workflow",
-      "description": "Autonomous AI video workflow (motion-lib 60fps & Remotion v2) + no-login Douyin watermark-free video downloader MCP (MIT). AI 全自动口播视频生成交付流水线 + 免登录抖音无水印视频下载 MCP",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-11-18T14:07:40Z",
-      "stars": 1,
-      "forks": 0,
-      "open_issues_and_prs": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-14T05:12:01Z",
-      "star_dates": [],
-      "fork_dates": [],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "awesome-lint",
-      "description": "Linter for Awesome lists",
-      "is_fork": true,
-      "archived": false,
-      "created_at": "2026-05-19T11:22:36Z",
-      "stars": 2,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-10-06T01:34:49Z",
-      "star_dates": [
-        "2026-09-15T13:09:35Z",
-        "2026-09-16T03:32:16Z"
-      ],
-      "fork_dates": [
-        "2026-10-17T08:59:06Z"
-      ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "campus-mutual-aid-cs",
-      "description": "校园互助系统开源（计科版）：SpringBoot + Uni-app 多端小程序 + JWT，闲置交易、表白墙、社区互动，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:36Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:43:41Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:01:12Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "campus-mutual-aid-im",
-      "description": "校园互助系统开源（信息管理版）：SpringBoot + Uni-app + MySQL，学业互助、生活帮助、技能分享，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:43Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "CSS",
-      "pushed_at": "2026-11-24T07:43:36Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:01:18Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "cc-switch",
-      "description": "A cross-platform desktop All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI.",
-      "is_fork": true,
-      "archived": false,
-      "created_at": "2026-03-22T02:29:57Z",
-      "stars": 2,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Rust",
-      "pushed_at": "2026-10-06T01:34:45Z",
-      "star_dates": [
-        "2026-09-15T13:09:36Z",
-        "2026-09-16T03:32:19Z"
-      ],
-      "fork_dates": [
-        "2026-10-17T08:59:10Z"
-      ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "collaborative-filtering-food-recommendation",
-      "description": "美食推荐系统开源：Django + 协同过滤算法 + Scrapy 爬虫，个性化推荐、搜索、收藏，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:41:55Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "HTML",
-      "pushed_at": "2026-11-24T07:43:30Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:01:43Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "cosmetics-ingredients-miniprogram",
-      "description": "美妆成分查询评分小程序开源：微信小程序 + SpringBoot + MyBatis-Plus + Redis，成分对比与评分，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:41:48Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-24T07:43:25Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:01:52Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
     {
       "name": "faliang-codex-ex",
       "description": "Draft, fact-check, review in WeMD, and prepare WeChat Official Account drafts.",
@@ -150,26 +20,8 @@
       "fork_dates": [
         "2026-10-14T15:48:12Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "flask-recruitment-visualization",
-      "description": "Flask 招聘数据可视化系统开源：Flask + SQLite + ECharts，轻量易部署，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:59Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "CSS",
-      "pushed_at": "2026-11-24T07:43:20Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:02:00Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "geo-console",
@@ -190,7 +42,43 @@
         "2026-09-27T07:37:38Z",
         "2026-09-28T00:15:02Z",
         "2026-09-29T11:52:29Z",
-        "2026-09-30T00:31:58Z"
+        "2026-09-30T00:31:58Z",
+        "2026-10-29T06:16:36Z",
+        "2026-10-31T06:04:18Z",
+        "2026-11-01T06:24:25Z",
+        "2026-11-01T18:05:08Z",
+        "2026-11-02T04:40:01Z",
+        "2026-11-02T06:06:43Z",
+        "2026-11-02T21:37:20Z",
+        "2026-11-04T03:52:16Z",
+        "2026-11-04T12:53:48Z",
+        "2026-11-04T14:09:17Z",
+        "2026-11-04T22:51:31Z",
+        "2026-11-05T01:34:17Z",
+        "2026-11-05T02:27:52Z",
+        "2026-11-05T02:59:57Z",
+        "2026-11-05T03:34:36Z",
+        "2026-11-05T07:16:14Z",
+        "2026-11-05T16:30:53Z",
+        "2026-11-06T06:32:07Z",
+        "2026-11-09T09:55:00Z",
+        "2026-11-10T02:52:54Z",
+        "2026-11-10T05:59:37Z",
+        "2026-11-12T06:21:36Z",
+        "2026-11-12T13:55:53Z",
+        "2026-11-13T01:25:03Z",
+        "2026-11-13T01:48:21Z",
+        "2026-11-13T08:26:38Z",
+        "2026-11-13T20:40:23Z",
+        "2026-11-14T03:48:17Z",
+        "2026-11-17T03:55:28Z",
+        "2026-11-17T16:56:02Z",
+        "2026-11-18T12:03:48Z",
+        "2026-11-23T13:15:27Z",
+        "2026-11-24T08:33:55Z",
+        "2026-12-01T09:16:48Z",
+        "2026-12-05T01:44:12Z",
+        "2026-12-12T04:11:35Z"
       ],
       "fork_dates": [
         "2026-09-16T03:30:33Z",
@@ -210,26 +98,8 @@
         "2026-11-19T10:52:13Z",
         "2026-12-08T03:32:43Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "grad-project-studio",
-      "description": "Evidence-linked system design, code, PlantUML, reports, and presentation workflows.",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-09-27T08:48:32Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Python",
-      "pushed_at": "2026-10-06T01:34:36Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:02:07Z"
-      ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "honestTai",
@@ -241,7 +111,7 @@
       "forks": 2,
       "open_issues_and_prs": 0,
       "language": "Python",
-      "pushed_at": "2026-12-24T07:31:05Z",
+      "pushed_at": "2026-12-25T07:45:35Z",
       "star_dates": [
         "2026-09-15T13:08:41Z",
         "2026-09-16T03:31:58Z"
@@ -250,87 +120,8 @@
         "2026-10-14T15:48:16Z",
         "2026-10-23T07:52:47Z"
       ],
-      "star_history_observed_at": "2026-12-25T07:44:59Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "house-price-bigdata-analysis",
-      "description": "大数据房价分析系统开源：Python 数据采集清洗 + K-means 聚类 + Django + 地图可视化，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:40:05Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-24T07:43:14Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:02:16Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "house-price-ml-visualization",
-      "description": "房价可视化系统开源：Python 爬虫 + K-means 机器学习聚类 + Django + 高德地图可视化，附开发文档与 PlantUML 架构图",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:40:06Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Python",
-      "pushed_at": "2026-11-24T07:43:08Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:02:31Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "hrouter-canvas",
-      "description": "Infinite-canvas image generation for coding agents (Claude Code, Codex, opencode, DeepSeek Harness). MCP server + local canvas for any OpenAI-Images or Gemini compatible site.",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-12T07:51:58Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "TypeScript",
-      "pushed_at": "2026-11-26T08:47:02Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:53:38Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "HRouter-Desktop",
-      "description": "A local-first desktop workbench for AI coding agents: providers, keys, models, profiles, routing and usage. Optional HRouter key quick setup. Built on CC Switch.",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-08-08T13:26:25Z",
-      "stars": 6,
-      "forks": 2,
-      "open_issues_and_prs": 15,
-      "language": "Rust",
-      "pushed_at": "2026-11-24T07:41:30Z",
-      "star_dates": [
-        "2026-09-15T13:09:26Z",
-        "2026-09-16T03:32:03Z",
-        "2026-09-27T07:38:31Z",
-        "2026-10-04T15:08:47Z",
-        "2026-10-06T07:39:57Z"
-      ],
-      "fork_dates": [
-        "2026-09-28T13:15:15Z",
-        "2026-10-14T15:46:20Z"
-      ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "hrouter-market-pulse",
@@ -345,15 +136,21 @@
       "pushed_at": "2026-11-24T07:41:14Z",
       "star_dates": [
         "2026-09-15T13:09:30Z",
-        "2026-09-16T03:32:10Z"
+        "2026-09-16T03:32:10Z",
+        "2026-10-16T10:18:09Z",
+        "2026-10-24T01:02:35Z",
+        "2026-10-24T08:31:18Z",
+        "2026-10-27T10:03:55Z",
+        "2026-10-30T06:14:05Z",
+        "2026-11-04T14:20:14Z"
       ],
       "fork_dates": [
         "2026-10-15T08:00:34Z",
         "2026-11-13T10:12:26Z",
         "2026-11-19T02:44:20Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "hsocial",
@@ -365,47 +162,17 @@
       "forks": 1,
       "open_issues_and_prs": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-12-25T07:01:51Z",
-      "star_dates": [],
+      "pushed_at": "2026-12-26T07:17:18Z",
+      "star_dates": [
+        "2026-12-23T15:58:12Z",
+        "2026-12-24T05:30:16Z",
+        "2026-12-25T02:55:07Z"
+      ],
       "fork_dates": [
         "2026-12-24T09:31:22Z"
       ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "magpie",
-      "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-      "is_fork": true,
-      "archived": false,
-      "created_at": "2026-11-23T15:25:26Z",
-      "stars": 0,
-      "forks": 0,
-      "open_issues_and_prs": 0,
-      "language": "Go",
-      "pushed_at": "2026-11-24T07:27:21Z",
-      "star_dates": [],
-      "fork_dates": [],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "microservices-community-errand",
-      "description": "社区跑腿小程序开源：SpringBoot 微服务 + Nacos + 负载均衡 + 熔断器，下单支付评价全流程，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:11Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:43:03Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:54:03Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "motion-lib",
@@ -418,112 +185,27 @@
       "open_issues_and_prs": 0,
       "language": "JavaScript",
       "pushed_at": "2026-11-24T12:09:28Z",
-      "star_dates": [],
+      "star_dates": [
+        "2026-11-18T14:31:09Z",
+        "2026-11-20T07:50:59Z",
+        "2026-11-23T00:11:53Z",
+        "2026-11-23T13:06:45Z",
+        "2026-11-24T04:11:39Z",
+        "2026-11-24T09:09:08Z",
+        "2026-11-25T03:20:12Z",
+        "2026-12-03T06:12:59Z",
+        "2026-12-11T06:45:01Z",
+        "2026-12-12T16:16:43Z",
+        "2026-12-13T14:36:12Z",
+        "2026-12-18T13:21:10Z",
+        "2026-12-24T16:14:04Z"
+      ],
       "fork_dates": [
         "2026-11-20T02:27:14Z",
         "2026-11-29T00:27:46Z"
       ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "php-property-management",
-      "description": "PHP 物业管理系统开源：FastAdmin（ThinkPHP5）+ MySQL，含业主、缴费、报修、车位、设备管理完整源码",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:40:31Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-24T07:42:55Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:54:07Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "python-novel-data-analysis",
-      "description": "Python 小说数据分析系统开源：爬虫 + Spark SQL + SpringBoot + Vue 可视化，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:15Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:50Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:54:11Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "python-web-security-scanner",
-      "description": "Web 安全检测系统开源：Python + Flask + Vue，Nmap 端口扫描、POC 漏洞检测、CMS 指纹识别，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:43:07Z",
-      "stars": 1,
-      "forks": 2,
-      "open_issues_and_prs": 0,
-      "language": "Python",
-      "pushed_at": "2026-11-24T07:42:45Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:54:15Z",
-        "2026-11-29T10:55:13Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "recruitment-data-visualization",
-      "description": "招聘数据可视化系统开源：Scrapy 爬虫 + Flask + Vue + ECharts 大屏，含协同过滤岗位推荐，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:40:05Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:40Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:54:32Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "rent-project",
-      "description": "Rental operations, electronic contracts, installment bills, and fulfillment.",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-09-09T14:51:41Z",
-      "stars": 8,
-      "forks": 3,
-      "open_issues_and_prs": 0,
-      "language": "Java",
-      "pushed_at": "2026-11-29T15:54:38Z",
-      "star_dates": [
-        "2026-09-14T02:36:54Z",
-        "2026-09-14T02:39:24Z",
-        "2026-09-15T13:09:25Z",
-        "2026-09-16T03:32:02Z",
-        "2026-09-26T14:35:20Z"
-      ],
-      "fork_dates": [
-        "2026-10-14T15:46:34Z",
-        "2026-11-12T16:05:36Z",
-        "2026-11-17T18:49:56Z"
-      ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "seedance-movie-mcp",
@@ -544,8 +226,8 @@
       "fork_dates": [
         "2026-10-14T15:47:50Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "seehtml-ai",
@@ -569,78 +251,8 @@
         "2026-10-14T15:38:46Z",
         "2026-10-14T15:47:00Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "spark-takeaway-data-analysis",
-      "description": "Spark 外卖数据分析系统开源：Spark 分布式计算 + SpringBoot + Vue + ECharts 可视化，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:40:47Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Java",
-      "pushed_at": "2026-11-24T07:42:35Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:54:49Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "Spider_XHS",
-      "description": "小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案",
-      "is_fork": true,
-      "archived": false,
-      "created_at": "2026-11-17T15:02:44Z",
-      "stars": 0,
-      "forks": 0,
-      "open_issues_and_prs": 0,
-      "language": "Python",
-      "pushed_at": "2026-11-24T07:41:44Z",
-      "star_dates": [],
-      "fork_dates": [],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "springboot-building-materials",
-      "description": "SpringBoot 微服务建筑材料管理系统开源：Nacos + Vue + MySQL + RBAC 权限，附开发文档与架构图",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:40:55Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:30Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:59:19Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "springboot-pet-adoption",
-      "description": "宠物领养管理系统开源：SpringBoot + Vue + MySQL，领养、寄养、救助、用品商城，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:26Z",
-      "stars": 1,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:24Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T08:00:51Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "sub2api-1",
@@ -657,8 +269,8 @@
       "fork_dates": [
         "2026-10-17T08:59:32Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     },
     {
       "name": "tauri-markdown-reader",
@@ -681,158 +293,8 @@
       "fork_dates": [
         "2026-10-14T15:47:16Z"
       ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "tourism-perception-bigdata",
-      "description": "游客感知大数据分析系统开源：Python 爬虫 + NLP 情感分析 + Flask + Vue 可视化，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:41:47Z",
-      "stars": 0,
-      "forks": 2,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:19Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:59:33Z",
-        "2026-10-23T07:52:02Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "vue-community-food-ordering",
-      "description": "社区点餐小程序开源：Uni-app + SpringBoot + MySQL，在线点餐、菜单推荐、订单管理，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:43:40Z",
-      "stars": 1,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:15Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-15T23:59:45Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "vue-game-company-website",
-      "description": "游戏公司官网开源：Vue + Node.js(Koa) + MySQL，产品展示、新闻、招聘前后台，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:43:13Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:10Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-17T08:58:26Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "vue-library-management",
-      "description": "图书管理系统开源：Vue + SpringBoot + MyBatis + MySQL，借还书、会员、分类管理完整实现，附开发文档",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:41:20Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:42:05Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-17T08:58:40Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "vue-springboot-gym-management",
-      "description": "健身房管理系统开源：Vue + SpringBoot + MySQL，会员、课程、打卡、器材、充值订单完整源码",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:41:33Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:41:59Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-17T08:58:44Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "vue-springboot-photo-sharing",
-      "description": "共享图片系统开源：Vue + SpringBoot 前后端分离，图片加密分享、以图识图，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:41:22Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Java",
-      "pushed_at": "2026-11-24T07:28:22Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-17T08:58:51Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "wechat-shop-netCore",
-      "description": "A historical ASP.NET Core shop backend for source exploration.",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2019-07-07T09:22:23Z",
-      "stars": 4,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "HTML",
-      "pushed_at": "2026-10-06T01:35:15Z",
-      "star_dates": [
-        "2021-04-13T00:56:50Z",
-        "2023-01-31T12:05:36Z",
-        "2026-09-15T13:09:27Z",
-        "2026-09-16T03:32:06Z"
-      ],
-      "fork_dates": [
-        "2026-10-14T15:47:36Z"
-      ],
-      "star_history_observed_at": "2026-10-07T06:30:01Z",
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
-    },
-    {
-      "name": "zongheng-novel-bigdata-analysis",
-      "description": "小说网站大数据分析系统开源：Scrapy + Spark SQL + SpringBoot + Vue 交互式可视化，附开发文档与 PlantUML 图源",
-      "is_fork": false,
-      "archived": false,
-      "created_at": "2026-10-08T03:42:04Z",
-      "stars": 0,
-      "forks": 1,
-      "open_issues_and_prs": 0,
-      "language": "Vue",
-      "pushed_at": "2026-11-24T07:41:52Z",
-      "star_dates": [],
-      "fork_dates": [
-        "2026-10-17T08:58:58Z"
-      ],
-      "star_history_observed_at": null,
-      "fork_history_observed_at": "2026-12-25T07:44:59Z"
+      "star_history_observed_at": "2026-12-26T07:18:18Z",
+      "fork_history_observed_at": "2026-12-26T07:18:18Z"
     }
   ]
 }

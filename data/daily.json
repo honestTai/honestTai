@@ -12142,5 +12142,51 @@
         "forks": 1
       }
     }
+  },
+  {
+    "date": "2026-12-26",
+    "observed_at": "2026-12-26T07:18:18Z",
+    "repos": {
+      "faliang-codex-ex": {
+        "stars": 2,
+        "forks": 1
+      },
+      "geo-console": {
+        "stars": 44,
+        "forks": 16
+      },
+      "honestTai": {
+        "stars": 2,
+        "forks": 2
+      },
+      "hrouter-market-pulse": {
+        "stars": 8,
+        "forks": 3
+      },
+      "hsocial": {
+        "stars": 3,
+        "forks": 1
+      },
+      "motion-lib": {
+        "stars": 13,
+        "forks": 2
+      },
+      "seedance-movie-mcp": {
+        "stars": 3,
+        "forks": 1
+      },
+      "seehtml-ai": {
+        "stars": 5,
+        "forks": 1
+      },
+      "sub2api-1": {
+        "stars": 0,
+        "forks": 1
+      },
+      "tauri-markdown-reader": {
+        "stars": 5,
+        "forks": 1
+      }
+    }
   }
 ]
